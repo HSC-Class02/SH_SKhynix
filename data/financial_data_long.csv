@@ -828,3 +828,19 @@
 2026,11013,quarterly-Q1,interest_expense,3023483000000.0,금융비용,CFS
 2026,11013,quarterly-Q1,gross_profit,41679414000000.0,매출총이익,CFS
 2026,11013,quarterly-Q1,revenue,52576287000000.0,매출액,CFS
+2026,11014,quarterly-Q3,total_assets,391800038000000.0,자산총계,CFS
+2026,11014,quarterly-Q3,cash,38324414000000.0,현금및현금성자산; 기초 현금및현금성자산; 분기말 현금및현금성자산; 현금및현금성자산의 환율변동효과; 현금및현금성자산의 순증감,CFS
+2026,11014,quarterly-Q3,receivables,59115844000000.0,매출채권; 기타,CFS
+2026,11014,quarterly-Q3,inventory,19355772000000.0,재고자산,CFS
+2026,11014,quarterly-Q3,depreciation,4274063000000.0,무형자산,CFS
+2026,11014,quarterly-Q3,intangibles_purchase,5234987000000.0,무형자산; 무형자산의 취득,CFS
+2026,11014,quarterly-Q3,ppe_purchase,128209735000000.0,유형자산; 유형자산의 취득,CFS
+2026,11014,quarterly-Q3,total_equity,309087581000000.0,자본총계; 부채및자본총계; 자본총계; 자본총계; 자본총계; 자본총계; 자본총계; 자본총계; 자본총계; 자본총계,CFS
+2026,11014,quarterly-Q3,debt,18551364000000.0,차입금; 리스부채; 차입금; 리스부채; 리스부채의 상환,CFS
+2026,11014,quarterly-Q3,current_liabilities,1062150000000.0,기타유동부채; 기타비유동부채,CFS
+2026,11014,quarterly-Q3,total_liabilities,82712457000000.0,부채총계,CFS
+2026,11014,quarterly-Q3,operating_profit,83333818000000.0,영업이익,CFS
+2026,11014,quarterly-Q3,cost_of_sales,14962547000000.0,매출원가,CFS
+2026,11014,quarterly-Q3,interest_expense,12170116000000.0,금융비용,CFS
+2026,11014,quarterly-Q3,gross_profit,89652936000000.0,매출총이익,CFS
+2026,11014,quarterly-Q3,revenue,104615483000000.0,매출액,CFS
